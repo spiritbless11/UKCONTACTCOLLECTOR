@@ -1,0 +1,24 @@
+{
+  "name": "UK Contact Collector Pro",
+  "short_name": "UK Collector",
+  "description": "Plateforme officielle de gestion des contacts étudiants - Université Kongo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#001F6B",
+  "theme_color": "#001F6B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23001F6B' stroke='%23F5C400' stroke-width='2.5'/><path d='M32 12 C30 18 26 18 27 23 C28 27 32 27 32 27 C32 27 36 27 37 23 C38 18 34 18 32 12Z' fill='%23F5C400'/><rect x='30' y='27' width='4' height='14' rx='2' fill='%23F5C400'/><path d='M32 8 L33.2 11.6 L37 11.6 L34 13.8 L35.2 17.4 L32 15.2 L28.8 17.4 L30 13.8 L27 11.6 L30.8 11.6Z' fill='%23CC0000'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23001F6B' stroke='%23F5C400' stroke-width='2.5'/><path d='M32 12 C30 18 26 18 27 23 C28 27 32 27 32 27 C32 27 36 27 37 23 C38 18 34 18 32 12Z' fill='%23F5C400'/><rect x='30' y='27' width='4' height='14' rx='2' fill='%23F5C400'/><path d='M32 8 L33.2 11.6 L37 11.6 L34 13.8 L35.2 17.4 L32 15.2 L28.8 17.4 L30 13.8 L27 11.6 L30.8 11.6Z' fill='%23CC0000'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
